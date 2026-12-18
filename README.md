@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://bay-zid.vercel.app/" target="_blank">
+  <a href="https://www.bayzidhosen.com/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0070F3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>&nbsp;
   <a href="https://linkedin.com/in/mdbayzid131" target="_blank">
@@ -53,7 +53,7 @@ Hi there! 👋 I'm **MD Bayzid Hosen**, a passionate **Software Engineer** speci
     <td width="50%" valign="top">
       <h3 align="center">🌐 Personal Portfolio</h3>
       <p align="center">
-        <a href="https://bay-zid.vercel.app/" target="_blank">
+        <a href="https://www.bayzidhosen.com/" target="_blank">
           <img src="https://img.shields.io/badge/Live_Demo-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
         </a>
       </p>
